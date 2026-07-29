@@ -1,0 +1,57 @@
+{
+  "$schema": "https://www.schemastore.org/package.json",
+  "name": "@relintio/nuxt",
+  "version": "1.0.0",
+  "description": "Nuxt 3 module for Relintio. Nitro middleware on the server and challenge handling in the browser, with the right key on each side.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": {
+    "name": "Relintio",
+    "url": "https://relintio.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Relintio/relintio-nuxt-agent.git"
+  },
+  "homepage": "https://relintio.com/docs/nuxt",
+  "bugs": {
+    "url": "https://github.com/Relintio/relintio-nuxt-agent/issues"
+  },
+  "keywords": [
+    "relintio",
+    "nuxt",
+    "nuxt-module",
+    "nitro",
+    "security",
+    "waf",
+    "bot-detection",
+    "bot-mitigation"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@nuxt/kit": "^3.10.0 || ^4.0.0",
+    "@relintio/agent": "^0.11.5",
+    "@relintio/browser-core": "^1.0.0"
+  },
+  "devDependencies": {
+    "nuxt": "^3.10.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test --test-timeout=10000 test/shim.test.mjs test/run-guard.test.mjs"
+  },
+  "main": "./src/module.js",
+  "exports": {
+    ".": "./src/module.js",
+    "./express-shim": "./src/runtime/express-shim.js"
+  }
+}

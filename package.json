@@ -1,7 +1,7 @@
 {
   "$schema": "https://www.schemastore.org/package.json",
   "name": "@relintio/nuxt",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Nuxt 3 module for Relintio. Nitro middleware on the server and challenge handling in the browser, with the right key on each side.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",
@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@nuxt/kit": "^3.10.0 || ^4.0.0",
-    "@relintio/agent": "^0.11.5",
+    "@relintio/agent": "^0.12.7",
     "@relintio/browser-core": "^1.0.0"
   },
   "publishConfig": {

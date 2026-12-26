@@ -7,7 +7,7 @@ import {
   useLogger,
 } from '@nuxt/kit';
 
-export const MODULE_VERSION = '1.0.0';
+export const MODULE_VERSION = '1.2.0';
 
 /**
  * The Relintio Nuxt module.
@@ -84,13 +84,13 @@ export default defineNuxtModule({
 
     if (options.server && !options.licenseKey) {
       logger.warn(
-        'No licenseKey — the Nitro middleware will not be registered and your server routes are unprotected. Set RELINTIO_LICENSE_KEY, or set `relintio.server: false` to silence this.',
+        'No licenseKey: the Nitro middleware will not be registered and your server routes are unprotected. Set RELINTIO_LICENSE_KEY, or set `relintio.server: false` to silence this.',
       );
     }
 
     if (options.client && !options.publishableKey) {
       logger.warn(
-        'No publishableKey — challenges will not be presented in the browser. Set RELINTIO_PUBLISHABLE_KEY, or set `relintio.client: false` to silence this.',
+        'No publishableKey. Challenges will not be presented in the browser. Set RELINTIO_PUBLISHABLE_KEY, or set `relintio.client: false` to silence this.',
       );
     }
 
